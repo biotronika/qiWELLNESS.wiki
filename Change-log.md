@@ -1,3 +1,7 @@
+# 2020-05-xx (alpha)
+## Atlas of meridians and acupuncture points (BAPs)
+1. The meridians and acupuncture point atlas works with web portal database: https://biotronics.eu/atlas
+
 # 2020-03-11:
 ## IONTOPHORESIS
 1. New tab
@@ -31,6 +35,3 @@
 ## EAP:
 1. Added  buttons for touch screen.
 
-# 2020-05-xx (alpha)
-
-1. The meridians and acupuncture point atlas works with web portal database: https://biotronics.eu/atlas
