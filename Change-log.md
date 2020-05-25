@@ -11,7 +11,7 @@
 3. Improved performance
 
 
-# 2020-05-25 (beta)
+# 2020-05-24 (beta)
 1. Add the Atlas of meridians and acupuncture points (BAPs) on biotronics portal
 2. The meridians and acupuncture point atlas works with web portal database: https://biotronics.eu/atlas
 3. Improved therapy grids behavior in EAP and EAP tabs.
