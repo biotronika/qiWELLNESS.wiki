@@ -1,8 +1,21 @@
-# 2020-05-xx (alpha)
-## Atlas of meridians and acupuncture points (BAPs)
-1. The meridians and acupuncture point atlas works with web portal database: https://biotronics.eu/atlas
-2. Improved therapy grids behavior in EAP and EAP tabs.
-3. EAP therapies search working on the portal REST interface. (Removed from update window).
+# 2020-05-xx (planed)
+## EAP
+1. EAP therapies search working on the portal REST interface.
+2. EAP therapies search added to Choose EAP therapy window
+3. Remove EAP therapies window
+4. Added link to EAP therapy in browser. New and edit EAP therapy item on portal for logged users.
+
+## RYODORAKU
+1. Analyze the result -> showing abnormal meridians, out of normal
+2. Send the result to EAP therapy
+3. Improved performance
+
+
+# 2020-05-25 (beta)
+1. Add the Atlas of meridians and acupuncture points (BAPs) on biotronics portal
+2. The meridians and acupuncture point atlas works with web portal database: https://biotronics.eu/atlas
+3. Improved therapy grids behavior in EAP and EAP tabs.
+
 
 # 2020-03-11:
 ## IONTOPHORESIS
