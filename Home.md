@@ -1,1 +1,1 @@
-Welcome to the qiWELLNESS wiki!
+[Change log](https://github.com/biotronika/qiWELLNESS/wiki/Change-log) 
