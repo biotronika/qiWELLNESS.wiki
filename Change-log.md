@@ -1,14 +1,20 @@
-# 2020-05-xx (planed)
+# 2020-06-xx (planed) 
+## RYODORAKU
+1. Analyze the result -> showing abnormal meridians, out of normal
+2. Send the result to EAP therapy
+3. Improved performance
+
+
+# 2020-06-04 
 ## EAP
 1. EAP therapies search working on the portal REST interface.
 2. EAP therapies search added to Choose EAP therapy window
 3. Remove EAP therapies window
 4. Added link to EAP therapy in browser. New and edit EAP therapy item on portal for logged users.
 
-## RYODORAKU
-1. Analyze the result -> showing abnormal meridians, out of normal
-2. Send the result to EAP therapy
-3. Improved performance
+## Others
+5. Removed Windows modules and made ready for multiplatform compillation
+6. Add linux binaries
 
 
 # 2020-05-24 (beta)
