@@ -5,7 +5,7 @@
 3. Improved performance
 
 
-# 2020-06-04 
+# 2020-06-04 (alpha)
 ## EAP
 1. EAP therapies search working on the portal REST interface.
 2. EAP therapies search added to Choose EAP therapy window
